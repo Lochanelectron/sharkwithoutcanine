@@ -20,3 +20,11 @@
 7. Hosting credentials/budget, once development and provider access are ready.
 
 No decision here authorizes real voyage advice. Keep each unresolved item visible.
+
+## Confirmed product direction — 2026-12-13
+
+- Primary audience: individual fishermen using smartphones; retain commercial, authority and research views in the full scope.
+- Geographic target: Indian Bay of Bengal coastline, including West Bengal, Odisha, Andhra Pradesh, eastern Tamil Nadu and relevant Puducherry enclaves. Andaman and Nicobar coverage is proposed subject to source availability; southern transition waters must be explicitly defined. No claim of complete data coverage yet.
+- Localization: Bengali, Odia, Telugu, Tamil, Hindi and English as core; Malayalam and Urdu proposed as additional languages. Survey island and local fishing communities for additional language needs; native-speaker review required for safety messages.
+- Target: 15 focused development days for an integrated demonstration, with a proposed five-day contingency. Not a guaranteed calendar deadline or authorization for production use.
+- Unresolved: provider permissions, authoritative boundaries, vessel-specific safety criteria, hosting and credentials. Never substitute fabricated live data.
